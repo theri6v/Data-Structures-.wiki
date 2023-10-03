@@ -8,7 +8,7 @@ Here we have followed the flow of learning a data structure and then the most re
 
 <img width="999" alt="Screenshot 2023-10-03 at 6 00 44 PM" src="https://github.com/theri6v/Data-Structures-/assets/69449560/61d1279c-9ab4-4063-b7b4-bdbf33ad5027">
 
-1. Array
+# 1. Array
 
 The most basic yet important data structure is the array. It is a linear data structure. An array is a collection of homogeneous data types where the elements are allocated contiguous memory. Because of the contiguous allocation of memory, any element of an array can be accessed in constant time. Each array element has a corresponding index number. 
 
